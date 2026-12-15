@@ -1,0 +1,22 @@
+# Dataset files
+dataset_backup/
+images/
+skin/
+
+# Dataset CSV files
+ham10000_metadata.csv
+train.csv
+validation.csv
+test.csv
+missing_images.csv
+extra_images.csv
+corrupted_images.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# IDE files
+.spyderproject
+.spyproject/
+.ipynb_checkpoints/
