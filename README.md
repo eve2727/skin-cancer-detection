@@ -43,16 +43,20 @@ The model is evaluated using:
 ## Model Results and Visualizations
 
 ### 1. Training Accuracy
-![Accuracy Graph](accuracy_graph.png)
+<img width="576" height="360" alt="accuracy_graph" src="https://github.com/user-attachments/assets/90e8465f-c64b-453e-80f6-11280e217434" />
+
 
 ### 2. Training Loss
-![Loss Graph](loss_graph.png)
+<img width="576" height="360" alt="loss_graph" src="https://github.com/user-attachments/assets/2462924f-7421-4bc0-99b1-e0cb58219e27" />
+
 
 ### 3. Confusion Matrix
-![Confusion Matrix](confusion_matrix.png)
+<img width="432" height="288" alt="confusion_matrix" src="https://github.com/user-attachments/assets/b7f285a9-b701-4177-955e-9f29d22cc77d" />
+
 
 ### 4. ROC Curve
-![ROC Curve](roc_curve.png)
+<img width="504" height="360" alt="roc_curve" src="https://github.com/user-attachments/assets/8702827d-7272-4d98-94dc-5704623fb4e1" />
+
 
 ### Model Performance
 - Test Accuracy: 76%
