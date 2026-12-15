@@ -40,6 +40,27 @@ The model is evaluated using:
 - `train_model.py` – Model training and evaluation
 - `predict.py` – Image prediction demonstration
 
+## Model Results and Visualizations
+
+### 1. Training Accuracy
+![Accuracy Graph](accuracy_graph.png)
+
+### 2. Training Loss
+![Loss Graph](loss_graph.png)
+
+### 3. Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+
+### 4. ROC Curve
+![ROC Curve](roc_curve.png)
+
+### Model Performance
+- Test Accuracy: 76%
+- Test AUC: 85.85%
+- Malignant Recall: 83%
+- Malignant Precision: 42%
+
+*These results are from the current experimental model and are not clinical performance claims.*
 ## Dataset
 HAM10000 dataset. Dataset files are not included in this repository.
 
